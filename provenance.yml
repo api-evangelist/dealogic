@@ -11,14 +11,26 @@ artifacts:
   capabilities/dealogic-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   conformance/dealogic-conformance.yml:
     method: searched
     evidence: declared in the artifact
   conventions/dealogic-conventions.yml:
     method: derived
     evidence: declared in the artifact
+  data-license/dealogic-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/dealogic-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/dealogic-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/dealogic-problem-types.yml:
     method: unknown
@@ -35,6 +47,9 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -44,7 +59,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -108,6 +123,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/dealogic-lifecycle.yml:
@@ -258,6 +276,9 @@ artifacts:
   plans/dealogic-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
+  privacy/dealogic-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/dealogic-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -293,6 +314,9 @@ artifacts:
     evidence: declared in the artifact
   skills/dealogic-sponsor-coverage.md:
     method: generated
+    evidence: declared in the artifact
+  terms/dealogic-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/dealogic-login-dealogic-com-oauth-authorization-server.json:
     method: unknown
